@@ -1,107 +1,29 @@
 [
     {
-        "data_hora": "2026-11-28T16:00",
-        "temperatura_c": 23.2,
-        "chance_chuva_pct": 99,
-        "volume_chuva_mm": 0.1,
-        "visibilidade_m": 9860.0,
-        "vento_kmh": 10.2,
-        "vento_rajada_kmh": 34.6,
-        "vento_direcao_graus": 73,
-        "onda_altura_m": 1.88,
-        "onda_periodo_s": 9.4,
-        "onda_direcao_graus": 161
-    },
-    {
-        "data_hora": "2026-11-28T17:00",
-        "temperatura_c": 22.9,
-        "chance_chuva_pct": 99,
-        "volume_chuva_mm": 0.1,
-        "visibilidade_m": 8100.0,
-        "vento_kmh": 9.7,
-        "vento_rajada_kmh": 32.8,
-        "vento_direcao_graus": 68,
-        "onda_altura_m": 1.9,
-        "onda_periodo_s": 9.15,
-        "onda_direcao_graus": 158
-    },
-    {
-        "data_hora": "2026-11-28T18:00",
-        "temperatura_c": 22.4,
-        "chance_chuva_pct": 98,
-        "volume_chuva_mm": 0.1,
-        "visibilidade_m": 3240.0,
-        "vento_kmh": 9.9,
-        "vento_rajada_kmh": 32.8,
-        "vento_direcao_graus": 78,
-        "onda_altura_m": 1.94,
-        "onda_periodo_s": 8.95,
-        "onda_direcao_graus": 156
-    },
-    {
-        "data_hora": "2026-11-28T19:00",
-        "temperatura_c": 22.0,
-        "chance_chuva_pct": 98,
-        "volume_chuva_mm": 0.7,
-        "visibilidade_m": 3540.0,
-        "vento_kmh": 10.6,
-        "vento_rajada_kmh": 35.6,
-        "vento_direcao_graus": 72,
-        "onda_altura_m": 2.0,
-        "onda_periodo_s": 8.75,
-        "onda_direcao_graus": 153
-    },
-    {
-        "data_hora": "2026-11-28T20:00",
-        "temperatura_c": 21.8,
-        "chance_chuva_pct": 98,
-        "volume_chuva_mm": 1.6,
-        "visibilidade_m": 3680.0,
-        "vento_kmh": 10.2,
-        "vento_rajada_kmh": 36.0,
-        "vento_direcao_graus": 69,
-        "onda_altura_m": 2.04,
-        "onda_periodo_s": 8.5,
-        "onda_direcao_graus": 151
-    },
-    {
-        "data_hora": "2026-11-28T21:00",
-        "temperatura_c": 21.8,
-        "chance_chuva_pct": 98,
-        "volume_chuva_mm": 0.6,
-        "visibilidade_m": 5080.0,
-        "vento_kmh": 10.9,
-        "vento_rajada_kmh": 37.1,
-        "vento_direcao_graus": 81,
-        "onda_altura_m": 2.1,
-        "onda_periodo_s": 8.35,
-        "onda_direcao_graus": 148
-    },
-    {
         "data_hora": "2026-11-28T22:00",
         "temperatura_c": 21.8,
-        "chance_chuva_pct": 99,
+        "chance_chuva_pct": 100,
         "volume_chuva_mm": 0.3,
         "visibilidade_m": 4720.0,
         "vento_kmh": 11.3,
         "vento_rajada_kmh": 38.5,
         "vento_direcao_graus": 83,
-        "onda_altura_m": 2.06,
-        "onda_periodo_s": 8.25,
-        "onda_direcao_graus": 147
+        "onda_altura_m": 2.08,
+        "onda_periodo_s": 8.3,
+        "onda_direcao_graus": 149
     },
     {
         "data_hora": "2026-11-28T23:00",
         "temperatura_c": 21.6,
-        "chance_chuva_pct": 99,
+        "chance_chuva_pct": 100,
         "volume_chuva_mm": 0.3,
         "visibilidade_m": 4860.0,
         "vento_kmh": 9.6,
         "vento_rajada_kmh": 38.9,
         "vento_direcao_graus": 73,
-        "onda_altura_m": 2.04,
-        "onda_periodo_s": 8.2,
-        "onda_direcao_graus": 147
+        "onda_altura_m": 2.06,
+        "onda_periodo_s": 8.3,
+        "onda_direcao_graus": 148
     },
     {
         "data_hora": "2026-11-29T00:00",
@@ -112,9 +34,9 @@
         "vento_kmh": 9.6,
         "vento_rajada_kmh": 34.9,
         "vento_direcao_graus": 76,
-        "onda_altura_m": 2.0,
-        "onda_periodo_s": 8.2,
-        "onda_direcao_graus": 146
+        "onda_altura_m": 2.04,
+        "onda_periodo_s": 8.3,
+        "onda_direcao_graus": 147
     },
     {
         "data_hora": "2026-11-29T01:00",
@@ -125,8 +47,8 @@
         "vento_kmh": 8.4,
         "vento_rajada_kmh": 35.3,
         "vento_direcao_graus": 81,
-        "onda_altura_m": 1.94,
-        "onda_periodo_s": 8.2,
+        "onda_altura_m": 2.0,
+        "onda_periodo_s": 8.25,
         "onda_direcao_graus": 146
     },
     {
@@ -138,9 +60,9 @@
         "vento_kmh": 8.4,
         "vento_rajada_kmh": 32.0,
         "vento_direcao_graus": 81,
-        "onda_altura_m": 1.9,
-        "onda_periodo_s": 8.2,
-        "onda_direcao_graus": 145
+        "onda_altura_m": 1.94,
+        "onda_periodo_s": 8.25,
+        "onda_direcao_graus": 146
     },
     {
         "data_hora": "2026-11-29T03:00",
@@ -151,7 +73,7 @@
         "vento_kmh": 8.3,
         "vento_rajada_kmh": 31.7,
         "vento_direcao_graus": 76,
-        "onda_altura_m": 1.84,
+        "onda_altura_m": 1.9,
         "onda_periodo_s": 8.2,
         "onda_direcao_graus": 145
     },
@@ -164,7 +86,7 @@
         "vento_kmh": 9.3,
         "vento_rajada_kmh": 32.8,
         "vento_direcao_graus": 77,
-        "onda_altura_m": 1.8,
+        "onda_altura_m": 1.86,
         "onda_periodo_s": 8.2,
         "onda_direcao_graus": 145
     },
@@ -177,9 +99,9 @@
         "vento_kmh": 9.5,
         "vento_rajada_kmh": 32.8,
         "vento_direcao_graus": 81,
-        "onda_altura_m": 1.78,
-        "onda_periodo_s": 8.25,
-        "onda_direcao_graus": 146
+        "onda_altura_m": 1.84,
+        "onda_periodo_s": 8.2,
+        "onda_direcao_graus": 145
     },
     {
         "data_hora": "2026-11-29T06:00",
@@ -190,9 +112,9 @@
         "vento_kmh": 9.2,
         "vento_rajada_kmh": 32.4,
         "vento_direcao_graus": 74,
-        "onda_altura_m": 1.74,
-        "onda_periodo_s": 8.25,
-        "onda_direcao_graus": 146
+        "onda_altura_m": 1.8,
+        "onda_periodo_s": 8.2,
+        "onda_direcao_graus": 145
     },
     {
         "data_hora": "2026-11-29T07:00",
@@ -203,9 +125,9 @@
         "vento_kmh": 9.5,
         "vento_rajada_kmh": 32.0,
         "vento_direcao_graus": 76,
-        "onda_altura_m": 1.72,
-        "onda_periodo_s": 8.25,
-        "onda_direcao_graus": 146
+        "onda_altura_m": 1.78,
+        "onda_periodo_s": 8.2,
+        "onda_direcao_graus": 145
     },
     {
         "data_hora": "2026-11-29T08:00",
@@ -216,9 +138,9 @@
         "vento_kmh": 10.1,
         "vento_rajada_kmh": 34.6,
         "vento_direcao_graus": 80,
-        "onda_altura_m": 1.68,
+        "onda_altura_m": 1.76,
         "onda_periodo_s": 8.2,
-        "onda_direcao_graus": 146
+        "onda_direcao_graus": 144
     },
     {
         "data_hora": "2026-11-29T09:00",
@@ -229,9 +151,9 @@
         "vento_kmh": 10.3,
         "vento_rajada_kmh": 34.6,
         "vento_direcao_graus": 88,
-        "onda_altura_m": 1.66,
+        "onda_altura_m": 1.74,
         "onda_periodo_s": 8.2,
-        "onda_direcao_graus": 146
+        "onda_direcao_graus": 144
     },
     {
         "data_hora": "2026-11-29T10:00",
@@ -242,9 +164,9 @@
         "vento_kmh": 10.6,
         "vento_rajada_kmh": 34.9,
         "vento_direcao_graus": 89,
-        "onda_altura_m": 1.66,
-        "onda_periodo_s": 8.15,
-        "onda_direcao_graus": 146
+        "onda_altura_m": 1.72,
+        "onda_periodo_s": 8.2,
+        "onda_direcao_graus": 144
     },
     {
         "data_hora": "2026-11-29T11:00",
@@ -255,9 +177,9 @@
         "vento_kmh": 11.0,
         "vento_rajada_kmh": 35.6,
         "vento_direcao_graus": 95,
-        "onda_altura_m": 1.64,
-        "onda_periodo_s": 8.15,
-        "onda_direcao_graus": 146
+        "onda_altura_m": 1.7,
+        "onda_periodo_s": 8.2,
+        "onda_direcao_graus": 144
     },
     {
         "data_hora": "2026-11-29T12:00",
@@ -268,47 +190,125 @@
         "vento_kmh": 12.2,
         "vento_rajada_kmh": 38.9,
         "vento_direcao_graus": 98,
-        "onda_altura_m": 1.64,
-        "onda_periodo_s": 8.1,
-        "onda_direcao_graus": 146
+        "onda_altura_m": 1.68,
+        "onda_periodo_s": 8.15,
+        "onda_direcao_graus": 144
     },
     {
         "data_hora": "2026-11-29T13:00",
         "temperatura_c": 23.4,
-        "chance_chuva_pct": 99,
+        "chance_chuva_pct": 100,
         "volume_chuva_mm": 0.2,
         "visibilidade_m": 7080.0,
         "vento_kmh": 12.1,
         "vento_rajada_kmh": 39.2,
         "vento_direcao_graus": 97,
-        "onda_altura_m": 1.64,
-        "onda_periodo_s": 8.05,
-        "onda_direcao_graus": 146
+        "onda_altura_m": 1.66,
+        "onda_periodo_s": 8.1,
+        "onda_direcao_graus": 144
     },
     {
         "data_hora": "2026-11-29T14:00",
         "temperatura_c": 23.6,
-        "chance_chuva_pct": 98,
+        "chance_chuva_pct": 100,
         "volume_chuva_mm": 0.4,
         "visibilidade_m": 5840.0,
         "vento_kmh": 13.3,
         "vento_rajada_kmh": 41.8,
         "vento_direcao_graus": 98,
-        "onda_altura_m": 1.62,
-        "onda_periodo_s": 7.95,
-        "onda_direcao_graus": 146
+        "onda_altura_m": 1.66,
+        "onda_periodo_s": 8.0,
+        "onda_direcao_graus": 145
     },
     {
         "data_hora": "2026-11-29T15:00",
         "temperatura_c": 23.4,
-        "chance_chuva_pct": 96,
+        "chance_chuva_pct": 98,
         "volume_chuva_mm": 0.4,
         "visibilidade_m": 6880.0,
         "vento_kmh": 12.6,
         "vento_rajada_kmh": 42.5,
         "vento_direcao_graus": 93,
+        "onda_altura_m": 1.64,
+        "onda_periodo_s": 7.95,
+        "onda_direcao_graus": 145
+    },
+    {
+        "data_hora": "2026-11-29T16:00",
+        "temperatura_c": 23.1,
+        "chance_chuva_pct": 92,
+        "volume_chuva_mm": 0.2,
+        "visibilidade_m": 7060.0,
+        "vento_kmh": 12.2,
+        "vento_rajada_kmh": 39.6,
+        "vento_direcao_graus": 92,
         "onda_altura_m": 1.62,
         "onda_periodo_s": 7.9,
-        "onda_direcao_graus": 146
+        "onda_direcao_graus": 145
+    },
+    {
+        "data_hora": "2026-11-29T17:00",
+        "temperatura_c": 22.4,
+        "chance_chuva_pct": 85,
+        "volume_chuva_mm": 0.1,
+        "visibilidade_m": 8420.0,
+        "vento_kmh": 12.7,
+        "vento_rajada_kmh": 39.2,
+        "vento_direcao_graus": 84,
+        "onda_altura_m": 1.62,
+        "onda_periodo_s": 7.85,
+        "onda_direcao_graus": 144
+    },
+    {
+        "data_hora": "2026-11-29T18:00",
+        "temperatura_c": 22.1,
+        "chance_chuva_pct": 80,
+        "volume_chuva_mm": 0.1,
+        "visibilidade_m": 8800.0,
+        "vento_kmh": 12.2,
+        "vento_rajada_kmh": 38.9,
+        "vento_direcao_graus": 81,
+        "onda_altura_m": 1.6,
+        "onda_periodo_s": 7.85,
+        "onda_direcao_graus": 144
+    },
+    {
+        "data_hora": "2026-11-29T19:00",
+        "temperatura_c": 21.8,
+        "chance_chuva_pct": 81,
+        "volume_chuva_mm": 0.1,
+        "visibilidade_m": 6680.0,
+        "vento_kmh": 11.6,
+        "vento_rajada_kmh": 37.8,
+        "vento_direcao_graus": 82,
+        "onda_altura_m": 1.58,
+        "onda_periodo_s": 7.85,
+        "onda_direcao_graus": 144
+    },
+    {
+        "data_hora": "2026-11-29T20:00",
+        "temperatura_c": 21.8,
+        "chance_chuva_pct": 85,
+        "volume_chuva_mm": 0.2,
+        "visibilidade_m": 4940.0,
+        "vento_kmh": 10.8,
+        "vento_rajada_kmh": 36.4,
+        "vento_direcao_graus": 75,
+        "onda_altura_m": 1.56,
+        "onda_periodo_s": 7.85,
+        "onda_direcao_graus": 144
+    },
+    {
+        "data_hora": "2026-11-29T21:00",
+        "temperatura_c": 21.8,
+        "chance_chuva_pct": 88,
+        "volume_chuva_mm": 0.1,
+        "visibilidade_m": 7380.0,
+        "vento_kmh": 10.2,
+        "vento_rajada_kmh": 35.6,
+        "vento_direcao_graus": 73,
+        "onda_altura_m": 1.54,
+        "onda_periodo_s": 7.85,
+        "onda_direcao_graus": 144
     }
 ]
